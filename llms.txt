@@ -1,0 +1,51 @@
+# Mecanicadesuelos — La Serena
+
+> Geotechnical engineering services in La Serena, Chile.
+
+## Services
+- [Aislacion Sismica](https://la-serena.geotecnia1.vip/aislacion-sismica/)
+- [Anclajes](https://la-serena.geotecnia1.vip/anclajes/)
+- [Calicatas](https://la-serena.geotecnia1.vip/calicatas/)
+- [Cbr Vial](https://la-serena.geotecnia1.vip/cbr-vial/)
+- [Cimentaciones](https://la-serena.geotecnia1.vip/cimentaciones/)
+- [Columnas Grava](https://la-serena.geotecnia1.vip/columnas-grava/)
+- [Densidad Cono Arena](https://la-serena.geotecnia1.vip/densidad-cono-arena/)
+- [Ensayo Cpt](https://la-serena.geotecnia1.vip/ensayo-cpt/)
+- [Ensayos Proctor](https://la-serena.geotecnia1.vip/ensayos-proctor/)
+- [Estabilidad Taludes](https://la-serena.geotecnia1.vip/estabilidad-taludes/)
+- [Excavaciones Profundas](https://la-serena.geotecnia1.vip/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://la-serena.geotecnia1.vip/excavaciones-subterraneo/)
+- [Exploracion](https://la-serena.geotecnia1.vip/exploracion/)
+- [Geotecnia Vial](https://la-serena.geotecnia1.vip/geotecnia-vial/)
+- [Granulometria](https://la-serena.geotecnia1.vip/granulometria/)
+- [Inyecciones](https://la-serena.geotecnia1.vip/inyecciones/)
+- [Laboratorio In Situ](https://la-serena.geotecnia1.vip/laboratorio-in-situ/)
+- [Laboratorio Lab](https://la-serena.geotecnia1.vip/laboratorio-lab/)
+- [Licuefaccion](https://la-serena.geotecnia1.vip/licuefaccion/)
+- [Limites Atterberg](https://la-serena.geotecnia1.vip/limites-atterberg/)
+- [Losas Fundacion](https://la-serena.geotecnia1.vip/losas-fundacion/)
+- [Masw](https://la-serena.geotecnia1.vip/masw/)
+- [Mejoramiento](https://la-serena.geotecnia1.vip/mejoramiento/)
+- [Microzonificacion Sismica](https://la-serena.geotecnia1.vip/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://la-serena.geotecnia1.vip/monitoreo-excavaciones/)
+- [Muros Contencion](https://la-serena.geotecnia1.vip/muros-contencion/)
+- [Pavimento Flexible](https://la-serena.geotecnia1.vip/pavimento-flexible/)
+- [Pavimento Rigido](https://la-serena.geotecnia1.vip/pavimento-rigido/)
+- [Permeabilidad In Situ](https://la-serena.geotecnia1.vip/permeabilidad-in-situ/)
+- [Pilotes](https://la-serena.geotecnia1.vip/pilotes/)
+- [Refraccion Sismica](https://la-serena.geotecnia1.vip/refraccion-sismica/)
+- [Resistividad](https://la-serena.geotecnia1.vip/resistividad/)
+- [Sismica](https://la-serena.geotecnia1.vip/sismica/)
+- [Sondajes Spt](https://la-serena.geotecnia1.vip/sondajes-spt/)
+- [Taludes](https://la-serena.geotecnia1.vip/taludes/)
+- [Triaxial](https://la-serena.geotecnia1.vip/triaxial/)
+- [Tuneles Suelo Blando](https://la-serena.geotecnia1.vip/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://la-serena.geotecnia1.vip/vibrocompactacion/)
+- [Zapatas](https://la-serena.geotecnia1.vip/zapatas/)
+
+## Contact
+- Website: https://la-serena.geotecnia1.vip/
+
+## About
+This site provides geotechnical engineering services in La Serena, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).

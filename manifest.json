@@ -1,0 +1,20 @@
+{
+  "name": "Mecanicadesuelos",
+  "short_name": "Mecanicadesu",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1F2937",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "es",
+  "orientation": "portrait-secondary",
+  "scope": "/",
+  "description": "Servicios geotécnicos profesionales en La Serena, Chile. Estudios de suelo, ensayos y consultoría técnica.",
+  "id": "/la-serena-1489"
+}
